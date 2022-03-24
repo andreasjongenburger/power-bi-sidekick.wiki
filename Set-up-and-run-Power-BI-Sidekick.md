@@ -1,16 +1,3 @@
-# Power BI Sidekick
-
-Use the external tool Power BI Sidekick to retrieve quick insights on the usage of many objects in your Power BI reports.
-1. Measures
-    * types (model/implicit/thin report)
-    * usage (fields/filters/formatting)
-2. Calculation groups
-1. Bookmarks
-1. A lot more
-
-Hopefully useful for many alike Power BI developers, just check it out!  
-See https://andreasjongenburger.com/ for an overview of use cases.
-
 # Setup instructions (first version)
 First make sure to **unmark** the ‘_Require user approval for new native database queries_’ option under `Options>Security>Native Database Queries`:  
 ![image](https://user-images.githubusercontent.com/30201838/159900028-9c958aaa-24dd-4a2e-bcb9-045396d9f523.png)

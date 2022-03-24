@@ -53,7 +53,7 @@ Finally, log in with the required credentials and wait for the Sidekick file to 
 
 Wait for the file to finish refreshing and start using the tools.
 
-### Closing remarks
+### Some remarks
 1. If - when the powershell script is running - you get a warning that the file paths have too many characters, follow the instructions in this online article:  
 https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/
 

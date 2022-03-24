@@ -8,7 +8,7 @@ Use the external tool Power BI Sidekick to retrieve quick insights on the usage 
 1. Bookmarks
 1. A lot more
 
-Useful for many alike Power BI developers, just check it out!  
+Hopefully useful for many alike Power BI developers, just check it out!  
 See https://andreasjongenburger.com/ for an overview of use cases.
 
 # Setup instructions (first version)
@@ -35,7 +35,7 @@ If the pbix-file has a connection with a Power BI dataset, the workspace name an
 If the datamodel is part of the pbix-file, this step is skipped.
 
 ### 2 Path pbix-file
-Next a list of currently opened pbix-files (and files with the same name) are presented from which the right one must be selected. This prevents typos, occurring frequently when requested to be filled in by the user.  
+Next a list of currently opened pbix-files (and files with the same name) are presented from which the right one must be selected. This prevents typos, occurring frequently when requested to be filled in manually by the user.  
 Type the number of the file that is under evaluation and press Enter.
 
 ### 3 Evaluate current file only or multiple files (live connection scenario)
@@ -44,22 +44,22 @@ It's possible to evaluate multiple (thin) reports that are connected to a single
 It is not required to really have a live connection active as long as the current file contains the dataset.
 
 ### 4 Open separate pbit-file or not
-Press 1 for opening a pbit-file that will run the sidekick evaluation. Always press 1 the first time.
+Press 1 for opening a pbit-file that will run the Power BI Sidekick evaluation. Always press 1 the first time.
 
 Press 2 if you already have a Power BI sidekick file open, that you want to refresh based on the newly collected specifics. In this case press 'Refresh' in the Sidekick Power BI-file.
 
-At last, log in with the required credentials and wait for the Sidekick file to have completed refreshing. For live connection to a Power BI dataset use the standard Power BI Service login process. For a local pbix-file, connect with your current credentials. Just hit Connect:
+Finally, log in with the required credentials and wait for the Sidekick file to have completed refreshing. For live connection to a Power BI dataset use the standard Power BI Service login process. For a local pbix-file, connect with your current credentials. Just hit Connect:  
 ![image](https://user-images.githubusercontent.com/30201838/159937255-5d0f1072-a63b-4e96-a42d-e6c9b7f407bb.png)
 
 Wait for the file to finish refreshing and start using the tools.
 
-###Closing remarks
+### Closing remarks
 1. If - when the powershell script is running - you get a warning that the file paths have too many characters, follow the instructions in this online article:  
 https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/
 
-1. I plan to extend this quick instruction in the near future
+1. I intend to extend this quick and dirty instruction in the near future.
 
-1. Disclaimer: the tool only is tested on my projects, so no guarantee that it is flawless. Please let me know me if you find errors or run in to trouble of any kind.
+1. Disclaimer: the tool only is tested on my projects, so no guarantee that it is flawless. Please let me know me if you find errors or run into trouble of any kind.
 
-1. Extra functionality is to generate documentation in Excel. Main benefit being that it provides customer-friendly accessible sharing of documentation.
+1. Coming soon: extra functionality to generate documentation in Excel. Main benefit being that it provides customer-friendly accessible sharing of documentation.
 

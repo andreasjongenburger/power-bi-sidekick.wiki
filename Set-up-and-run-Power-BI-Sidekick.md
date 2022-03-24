@@ -38,7 +38,9 @@ Press 2 if you already have a Power BI sidekick file open, that you want to refr
 Finally, log in with the required credentials and wait for the Sidekick file to have completed refreshing. For live connection to a Power BI dataset use the standard Power BI Service login process. For a local pbix-file, connect with your current credentials. Just hit Connect:  
 ![image](https://user-images.githubusercontent.com/30201838/159937255-5d0f1072-a63b-4e96-a42d-e6c9b7f407bb.png)
 
-Wait for the file to finish refreshing and start using the tools.
+Wait for the file to finish refreshing and start using the tools.  
+
+For optimal usage I'd advice to publish to Power BI Service. Navigating is heavily based on clicking buttons, you can run different versions of the same report on different tabs and it is easy to create bookmarks for interesting findings that you want to reevaluate later or discuss with colleagues/clients.
 
 ### Some remarks
 1. If - when the powershell script is running - you get a warning that the file paths have too many characters, follow the instructions in this online article:  

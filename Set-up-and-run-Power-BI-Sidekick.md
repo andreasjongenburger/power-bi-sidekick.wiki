@@ -42,7 +42,7 @@ Wait for the file to finish refreshing and start using the tools.
 
 For optimal usage I'd advice to publish to Power BI Service. Navigating is heavily based on clicking buttons, you can run different versions of the same report on different tabs and it is easy to create bookmarks for interesting findings that you want to discuss with colleagues/clients or reevaluate later.
 
-### Some remarks
+### Additional remarks
 1. If - when the powershell script is running - you get a warning that the file paths have too many characters, follow the instructions in this online article:  
 https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/
 

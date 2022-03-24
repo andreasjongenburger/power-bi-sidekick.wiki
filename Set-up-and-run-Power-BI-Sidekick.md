@@ -40,7 +40,7 @@ Finally, log in with the required credentials and wait for the Sidekick file to 
 
 Wait for the file to finish refreshing and start using the tools.  
 
-For optimal usage I'd advice to publish to Power BI Service. Navigating is heavily based on clicking buttons, you can run different versions of the same report on different tabs and it is easy to create bookmarks for interesting findings that you want to reevaluate later or discuss with colleagues/clients.
+For optimal usage I'd advice to publish to Power BI Service. Navigating is heavily based on clicking buttons, you can run different versions of the same report on different tabs and it is easy to create bookmarks for interesting findings that you want to discuss with colleagues/clients or reevaluate later.
 
 ### Some remarks
 1. If - when the powershell script is running - you get a warning that the file paths have too many characters, follow the instructions in this online article:  

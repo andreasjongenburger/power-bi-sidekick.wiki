@@ -43,12 +43,12 @@ Wait for the file to finish refreshing and start using the tools.
 For optimal usage I'd advice to publish to Power BI Service. Navigating is heavily based on clicking buttons, you can run different versions of the same report on different tabs and it is easy to create bookmarks for interesting findings that you want to discuss with colleagues/clients or reevaluate later.
 
 ### Additional remarks
-1. If - when the powershell script is running - you get a warning that the file paths have too many characters, follow the instructions in this online article:  
+1. If you don't like powershell's warnings about file paths being too long, follow the instructions in this article to eliminate them:
 https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/
 
-1. I intend to extend this quick and dirty instruction in the near future.
+1. I intend to extend this quick and dirty instruction soon.
 
 1. Disclaimer: the tool only is tested on my projects, so no guarantee that it is flawless. Please let me know me if you find errors or run into trouble of any kind.
 
-1. Coming soon: extra functionality to generate documentation in Excel. Main benefit being that it provides customer-friendly accessible sharing of documentation.
+1. Coming soon: extra functionality to generate documentation in Excel. Main benefit being it's customer-friendly accessible format.
 

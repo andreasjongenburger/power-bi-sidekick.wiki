@@ -14,7 +14,8 @@ That's it.
 Go to the External Tools tab in the Power BI Desktop and press the 'Power BI Sidekick' button:  
 ![image](https://user-images.githubusercontent.com/30201838/159908427-c35616ac-21d6-4d64-abb7-4f403dc00f54.png)
 ***
-This will open a command line window that will walk you through the options.
+This will open a command line window that will walk you through the options. At this moment, there are two ways to use the tool. Option 1 is running the tool locally with pbix-files on your own device and option 2 is to connect to a dataset on Power BI Service (Premium or PPU). In the live connection scenario step 1 below is included:
+
 ### 1 Live connection with Power BI (Premium and Premium per user only!)
 If the pbix-file has a connection with a Power BI dataset, the workspace name and dataset name are requested for. See bottom right of the PBI desktop window for the correct names:  
 ![image](https://user-images.githubusercontent.com/30201838/159910316-b330fe57-4cec-472d-95d7-1ec8a905e0c0.png)

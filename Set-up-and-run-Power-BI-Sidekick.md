@@ -33,7 +33,7 @@ If the pbix-file has a connection with a Power BI dataset, the workspace name an
 If the dataset is part of the pbix-file (option 1), the first step is skipped.
 
 ### 2 Select path and name pbix-file
-The path and name of the pbix-file is required to retrieve report information. To avoid - frequently occuring - typos through manual input by the user, a list is presented of currently opened pbix-files (and files with the same name). Select the right file by its number in the list and press Enter.
+The path and name of the pbix-file are required to retrieve report information. To avoid typos through manual input by the user, a list is presented of currently opened pbix-files (and files with the same name). Select the right file by its number in the list and press Enter.
 
 
 ### 3 Evaluate current file only or multiple files (live connection + thin reports scenario)

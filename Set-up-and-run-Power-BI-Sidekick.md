@@ -24,7 +24,7 @@ That’s about it for preparations.
 After opening the Power BI Desktop file that you want to evaluate, go to the External Tools tab and press the 'Power BI Sidekick' button:  
 ![image](https://user-images.githubusercontent.com/30201838/159908427-c35616ac-21d6-4d64-abb7-4f403dc00f54.png)
 ***
-This will open a command line window that walks you through the options. At this moment, there are two ways to use the tool. Option 1 is running the tool locally with pbix-files on your device and option 2 is to connect to a dataset on Power BI Service (Premium or PPU). In the live connection scenario step 1 below is included in the walk through:
+This will open a powershell window that walks you through the options (see section 'Powershell problems' below if the powershell window is not working). At this moment, there are two ways to use the tool. Option 1 is running the tool locally with pbix-files on your device and option 2 is to connect to a dataset on Power BI Service (Premium or PPU). In the live connection scenario step 1 below is included in the walk through:
 
 ### 1 Live connection with Power BI (Premium and Premium per user only!)
 If the pbix-file has a connection with a Power BI dataset, the workspace name and dataset name are requested for. See bottom right of the PBI desktop window for the correct names:  
@@ -50,9 +50,51 @@ Finally, log in with the required credentials and wait for the Sidekick file to 
 ![image](https://user-images.githubusercontent.com/30201838/159937255-5d0f1072-a63b-4e96-a42d-e6c9b7f407bb.png)
 
 Wait for the file to finish refreshing and start using Power BI Sidekick.
-
+***
 ### User experience
 For optimal usage I'd advice to publish to Power BI Service. Navigating is heavily based on clicking buttons, you can run different versions of the same report on different tabs and it is easy to create bookmarks for interesting findings that you want to discuss with colleagues/clients or reevaluate later.
+***
+### Powershell problems
+As you can read above, when you click on the PBI Sidekick button in the 'External tools' ribbon, a powershell window should open with a short walk through. If this is not working properly, maybe one of these suggestions may solve the problem.
+
+1. If the powershell window pops up and disappears immediately, the powershell permissions probably are not set properly.
+
+Open Powershell as administrator, by pressing the Windows-button and start typing 'powershell':
+
+![OpenAsAdmin](https://user-images.githubusercontent.com/30201838/209313800-2439110b-5457-4c7d-82a8-48c4bc3e54bf.png)
+
+Run the following command to see if the execution policy for current user is set properly. It should be _RemoteSigned_ : 
+
+`Get-ExecutionPolicy -List`
+
+![PolicyCurrentUserUndefined](https://user-images.githubusercontent.com/30201838/209314986-21d473ca-292a-40d8-8023-9e29a5914b26.png)
+
+If not, run this command to change it:
+
+`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
+
+If you trust the file, enter 'y' and Enter:
+
+![SetPolicyCurrentUserRemoteSigned](https://user-images.githubusercontent.com/30201838/209315134-3e190c8b-f3fa-440f-9ef4-eba879984790.png)
+
+Now it should look like this:
+
+![PolicyCurrentUserRemoteSigned](https://user-images.githubusercontent.com/30201838/209315277-d1f089d3-e683-4953-af75-2f3a671ac4cf.png)
+
+Since the powershell script is downloaded from the internet, you might also have to unblock it (again, if you trust the file!):
+
+`Unblock-File -Path C:\PBISidekickTemp\CollectInputPBISidekick.ps1`
+
+Now it should run smoothly. If not, please let me know. Hopefully I can help out.
+
+
+2. If the list of found .pbix-files is empty:
+
+![EmptyListPBIXfiles](https://user-images.githubusercontent.com/30201838/209319520-6cbf0952-e905-4b80-96fd-28bea71bb39d.png)
+
+Make sure to save the file in a folder that's included in the path(s) that you provided in the 'CollectInputPBISidekick.ps1' file (see in the first step after downloading the files above).
+***
+
 
 ### Additional remarks
 1. If you don't like powershell's warnings about file paths being too long, follow the instructions in this article to eliminate them:

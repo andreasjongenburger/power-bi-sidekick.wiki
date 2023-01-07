@@ -21,6 +21,17 @@ That’s about it for preparations.
 
 
 # Run Power BI Sidekick
+***
+[EDIT: 07 Jan 23] The walk-through in Powershell is renewed!
+
+See 3-minute video for the improved version including a connection with the Power BI Rest API. 
+
+Click on image below to go to the Youtube video:
+
+[![youtube4scenarios](https://user-images.githubusercontent.com/30201838/211135299-9650a018-41cb-475e-ba38-621587e68a52.png)](https://www.youtube.com/watch?v=7uSdAEiARcM)
+
+The description below will be updated as soon as possible.
+***
 After opening the Power BI Desktop file that you want to evaluate, go to the External Tools tab and press the 'Power BI Sidekick' button:  
 ![image](https://user-images.githubusercontent.com/30201838/159908427-c35616ac-21d6-4d64-abb7-4f403dc00f54.png)
 ***
